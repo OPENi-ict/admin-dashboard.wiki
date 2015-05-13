@@ -44,3 +44,39 @@ Step by Step Guide for Permission Builder
 ![With Type Reference](http://i.imgur.com/i5DXd2t.png)
 
 8: Once the Permission have been stored, the app details page will show the permission of the application.
+
+***
+
+## Service Enabler Permissions
+
+**Proceed as before until Step 5.**
+
+### Add Service Enabler
+![Add Service Enabler](http://i.imgur.com/IIFaobb.png)
+
+6:Click **Add Service Enabler** to see a list of Platform Service Enablers
+
+### Select Service Enabler
+![Select Service Enabler](http://i.imgur.com/BkNKew3.png)
+
+7: Select the SE to use within your application.
+
+### Confirm Service Enabler
+![Added Service Enabler](http://i.imgur.com/wKhazpt.png)
+
+8: The SE will then appear in the middle section of the screen to confirm its use within the application.
+
+### Service Enabler JSON
+![Service Enabler JSON](http://i.imgur.com/Fc1Bonz.png)
+
+9: It will also appear in the permission manifest on the right hand side.
+
+### App Detail Page
+![App Detail Page](http://i.imgur.com/u8LvlNq.png)
+
+10: Once persisted the SE can be seen on the application detail page.
+
+### SE Permission Dialog
+![SE Permission Dialog](http://i.imgur.com/TKQuNDM.png)
+
+11: With an SE added to your application the permission dialog should look similar to this.
